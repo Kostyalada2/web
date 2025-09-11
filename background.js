@@ -7,8 +7,8 @@ function randomBackground() {
     const source = vid.querySelector("source");
 
     source.src = background;
-    vid.load();   // reload video with new src
-    vid.play();   // make sure autoplay kicks in
+    vid.load();   
+    vid.play();   
 }
 
 
